@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كريم ديزاينر | Kaream Designer - مصمم جرافيك وبصريات إبداعية</title>
+  <meta name="description" content="الموقع الرسمي للمصمم الجرافيكي كريم ديزاينر (Kaream Designer). تصميم هويات بصرية، أزياء رياضية، سوشيال ميديا، تغليف منتجات، وإعلانات تجارية احترافية.">
+  <meta name="keywords" content="كريم ديزاينر, Kaream Designer, مصمم جرافيك, Graphic Designer, تصميم شعارات, تصميم هوية بصرية, سوشيال ميديا, تصميم تيشرتات, تغليف">
+  <meta name="author" content="Kaream Designer">
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:title" content="كريم ديزاينر | Kaream Designer - معرض الأعمال الإبداعية">
+  <meta property="og:description" content="نحول الأفكار إلى تحف بصرية مبتكرة. تصفح أعمالي واطلب تصميمك فوراً عبر واتساب.">
+  <meta property="og:image" content="images/kaream-profile.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Cairo & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Background Blobs -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo">
+        <div class="logo-symbol">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 8L20 20L8 32V8Z" fill="url(#logo_grad_1)"/>
+            <path d="M32 8L20 20L32 32V8Z" fill="url(#logo_grad_2)"/>
+            <circle cx="20" cy="20" r="4" fill="#00f2fe"/>
+            <defs>
+              <linearGradient id="logo_grad_1" x1="8" y1="8" x2="20" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF007F"/>
+                <stop offset="1" stop-color="#7928CA"/>
+              </linearGradient>
+              <linearGradient id="logo_grad_2" x1="32" y1="8" x2="20" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00f2fe"/>
+                <stop offset="1" stop-color="#4facfe"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="brand-name">KAREAM</span>
+          <span class="brand-sub">DESIGNER <span class="sparkle">✦</span></span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active" data-i18n="nav_home">الرئيسية</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav_about">عن كريم</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav_skills">المهارات والبرامج</a></li>
+          <li><a href="#portfolio" class="nav-link" data-i18n="nav_portfolio">معرض الأعمال</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav_services">الخدمات</a></li>
+          <li><a href="#calculator" class="nav-link" data-i18n="nav_calc">حاسبة التكلفة</a></li>
+          <li><a href="#testimonials" class="nav-link" data-i18n="nav_reviews">آراء العملاء</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معي</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons & Controls -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="icon-btn" title="تبديل المظهر" aria-label="تبديل المظهر">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <!-- Language Toggle -->
+        <button id="langToggle" class="icon-btn lang-btn" title="Switch Language" aria-label="تبديل اللغة">
+          <span class="lang-text">EN</span>
+        </button>
+
+        <!-- CTA Direct WhatsApp / Order -->
+        <a href="https://wa.me/201096580144?text=مرحباً%20كريم،%20أرغب%20في%20طلب%20تصميم%20جديد" target="_blank" rel="noopener" class="btn btn-primary nav-cta">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span data-i18n="cta_hire">تواصل واتساب</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button id="mobileMenuBtn" class="hamburger-btn" aria-label="القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_status">متاح لقبول مشاريع وتصاميم جديدة لعام 2025 - 2026</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero_greeting">مرحباً، أنا</span>
+            <span class="gradient-text">كريم ديزاينر</span>
+            <br>
+            <span class="hero-subtitle-line" data-i18n="hero_tagline">أحول أفكارك إلى تحف بصرية مبتكرة تأسر جمهورك</span>
+          </h1>
+
+          <p class="hero-description" data-i18n="hero_bio_short">
+            مصمم جرافيك وبصريات إبداعي، متخصص في بناء الهويات التجارية الفاخرة، تصاميم السوشيال ميديا الإعلانية عالية التأثير، تصميم الأزياء الرياضية والملابس، والمؤثرات البصرية ثلاثية الأبعاد التي تبرز علامتك التجارية بقوة.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#portfolio" class="btn btn-primary btn-glow">
+              <i class="fa-solid fa-eye"></i>
+              <span data-i18n="hero_btn_portfolio">استكشف معرض الأعمال</span>
+            </a>
+            <a href="https://wa.me/201096580144?text=مرحباً%20كريم،%20أرغب%20في%20الاستفسار%20عن%20خدمات%20التصميم" target="_blank" rel="noopener" class="btn btn-whatsapp" id="heroWhatsappBtn">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span data-i18n="hero_btn_whatsapp">محادثة واتساب مباشرة (+20 10 96580144)</span>
+            </a>
+            <a href="#calculator" class="btn btn-outline">
+              <i class="fa-solid fa-calculator"></i>
+              <span data-i18n="hero_btn_calc">حاسبة الأسعار التفاعلية</span>
+            </a>
+          </div>
+
+          <!-- Hero Metrics -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num" data-target="500">+<span class="counter">500</span></div>
+              <div class="stat-label" data-i18n="stat_projects">مشروع وتصميم منجز</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-num" data-target="150">+<span class="counter">150</span></div>
+              <div class="stat-label" data-i18n="stat_clients">عميل سعيد وموثوق</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-num" data-target="5">+<span class="counter">5</span></div>
+              <div class="stat-label" data-i18n="stat_experience">سنوات من الاحترافية</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-num">100%</div>
+              <div class="stat-label" data-i18n="stat_quality">التزام بالجودة والمواعيد</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Real Photo of Kaream with Neon Glow & Floating Badges -->
+        <div class="hero-visual">
+          <div class="visual-card-wrapper">
+            <div class="designer-card-showcase">
+              <div class="floating-badge badge-top-right">
+                <i class="fa-solid fa-palette text-pink"></i>
+                <div>
+                  <h4 data-i18n="badge_visual">هويات فريدة</h4>
+                  <p>Brand & Apparel</p>
+                </div>
+              </div>
+
+              <div class="floating-badge badge-bottom-left">
+                <i class="fa-solid fa-bolt text-cyan"></i>
+                <div>
+                  <h4 data-i18n="badge_delivery">تسليم فائق السرعة</h4>
+                  <p>Fast Turnaround</p>
+                </div>
+              </div>
+
+              <div class="floating-badge badge-middle-left">
+                <i class="fa-solid fa-star text-amber"></i>
+                <div>
+                  <h4 data-i18n="badge_rating">تقييم 5 نجوم</h4>
+                  <p>Top Rated Designer</p>
+                </div>
+              </div>
+
+              <!-- Main Visual: Kaream Profile Image -->
+              <div class="artwork-showcase">
+                <div class="profile-image-frame">
+                  <div class="profile-glow-ring"></div>
+                  <img src="images/kaream-profile.jpg" alt="كريم ديزاينر - Kaream Designer" class="profile-real-img">
+                </div>
+
+                <div class="designer-title-tag">
+                  <span class="tag-name">Kaream Designer</span>
+                  <span class="tag-role">Graphic Designer & Visual Artist</span>
+                </div>
+
+                <!-- Software Pill Floating Cloud -->
+                <div class="software-pills">
+                  <span class="soft-pill ps"><i class="fa-solid fa-p"></i> Photoshop</span>
+                  <span class="soft-pill ai"><i class="fa-solid fa-pen-nib"></i> Illustrator</span>
+                  <span class="soft-pill ae"><i class="fa-solid fa-film"></i> After Effects</span>
+                  <span class="soft-pill fg"><i class="fa-brands fa-figma"></i> Figma</span>
+                  <span class="soft-pill bl"><i class="fa-solid fa-cube"></i> Blender 3D</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge" data-i18n="about_badge">من هو كريم؟</span>
+          <h2 class="section-title" data-i18n="about_title">المصمم الجرافيكي <span class="gradient-text">كريم ديزاينر</span></h2>
+          <p class="section-subtitle" data-i18n="about_subtitle">شغف لا متناهٍ في تحويل الأفكار المعقدة إلى تصاميم بصرية بسيطة، مؤثرة ولا تُنسى.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-panel">
+            <div class="about-card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3 data-i18n="about_philosophy_title">فلسفة التصميم الإبداعي</h3>
+            <p data-i18n="about_philosophy_desc">
+              التصميم بالنسبة لي ليس مجرد ألوان وخطوط، بل هو فن حل المشكلات وبناء روابط عاطفية قوية بين علامتك التجارية وعملائك. أحرص دائماً على تقديم حلول بصرية فريدة مخصصة لكل عميل.
+            </p>
+          </div>
+
+          <div class="about-card glass-panel">
+            <div class="about-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <h3 data-i18n="about_strategy_title">تصاميم قائمة على التحويل (ROI)</h3>
+            <p data-i18n="about_strategy_desc">
+              أصمم إعلانات وسوشيال ميديا وتغليف منتجات تركز على جذب انتباه العميل في أول 3 ثوانٍ ورفع معدلات المبيعات من خلال علم سيكولوجيا الألوان وتوزيع العناصر البصرية الدقيقة.
+            </p>
+          </div>
+
+          <div class="about-card glass-panel">
+            <div class="about-card-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3 data-i18n="about_complete_title">تسليم ملفات كاملة ومفتوحة</h3>
+            <p data-i18n="about_complete_desc">
+              ستحصل على جميع صيغ العمل بجودة طباعة فائقة (CMYK) وجودة ويب رقمية (RGB) مع الملفات المصدرية المفتوحة (AI, PSD, PDF, SVG, EPS) لضمان تحكمك الكامل بهويتك.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Tools Proficiency Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge" data-i18n="skills_badge">ترسانة البرامج والمهارات</span>
+          <h2 class="section-title" data-i18n="skills_title">البرامج والتقنيات التي <span class="gradient-text">أتقنها باحتراف</span></h2>
+          <p class="section-subtitle" data-i18n="skills_subtitle">استخدام أحدث الأدوات العالمية في صناعة المحتوى البصري والغرافيكس.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Item 1 -->
+          <div class="skill-card glass-panel">
+            <div class="skill-head">
+              <div class="skill-icon-box ps-icon">
+                <i class="fa-solid fa-paintbrush"></i>
+              </div>
+              <div class="skill-info">
+                <h4>Adobe Photoshop</h4>
+                <p>دمج الصور، البوسترات، المعالجة الرقمية والتلاعب البصري</p>
+              </div>
+              <span class="skill-percentage">98%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 98%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Item 2 -->
+          <div class="skill-card glass-panel">
+            <div class="skill-head">
+              <div class="skill-icon-box ai-icon">
+                <i class="fa-solid fa-vector-square"></i>
+              </div>
+              <div class="skill-info">
+                <h4>Adobe Illustrator</h4>
+                <p>رسم الشعارات، الفيكتور، الهويات البصرية والرسوم التوضيحية</p>
+              </div>
+              <span class="skill-percentage">96%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 96%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Item 3 -->
+          <div class="skill-card glass-panel">
+            <div class="skill-head">
+              <div class="skill-icon-box figma-icon">
+                <i class="fa-brands fa-figma"></i>
+              </div>
+              <div class="skill-info">
+                <h4>Figma & UI/UX</h4>
+                <p>تصميم واجهات المواقع والتطبيقات وتجربة المستخدم التفاعلية</p>
+              </div>
+              <span class="skill-percentage">92%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 92%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Item 4 -->
+          <div class="skill-card glass-panel">
+            <div class="skill-head">
+              <div class="skill-icon-box ae-icon">
+                <i class="fa-solid fa-play"></i>
+              </div>
+              <div class="skill-info">
+                <h4>Adobe After Effects</h4>
+                <p>الموشن جرافيك، تحريك اللوجوهات، والمؤثرات البصرية للإعلانات</p>
+              </div>
+              <span class="skill-percentage">90%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Item 5 -->
+          <div class="skill-card glass-panel">
+            <div class="skill-head">
+              <div class="skill-icon-box id-icon">
+                <i class="fa-solid fa-book-open"></i>
+              </div>
+              <div class="skill-info">
+                <h4>Adobe InDesign</h4>
+                <p>الكتالوجات، البروفايل التعريفي للشركات، المجلات والكتب</p>
+              </div>
+              <span class="skill-percentage">88%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 88%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Item 6 -->
+          <div class="skill-card glass-panel">
+            <div class="skill-head">
+              <div class="skill-icon-box bl-icon">
+                <i class="fa-solid fa-cubes"></i>
+              </div>
+              <div class="skill-info">
+                <h4>Blender 3D & Mockups</h4>
+                <p>رندرة المنتجات ثلاثية الأبعاد، موك اب المنتجات وتغليف العبوات</p>
+              </div>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery Section with Real Projects & Interactive Modal -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge" data-i18n="portfolio_badge">الأعمال والابتكارات</span>
+          <h2 class="section-title" data-i18n="portfolio_title">معرض <span class="gradient-text">الأعمال الإبداعية</span></h2>
+          <p class="section-subtitle" data-i18n="portfolio_subtitle">تصفح نخبة من التصاميم الحقيقية المصممة بعناية فائقة لعملائي في مختلف المجالات.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="portfolio-filters" id="portfolioFilters">
+          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">الكل</button>
+          <button class="filter-btn" data-filter="packaging" data-i18n="filter_packaging">تغليف ومنتجات</button>
+          <button class="filter-btn" data-filter="social" data-i18n="filter_social">سوشيال ميديا وإعلانات</button>
+          <button class="filter-btn" data-filter="apparel" data-i18n="filter_apparel">أزياء وملابس رياضية</button>
+          <button class="filter-btn" data-filter="branding" data-i18n="filter_branding">الهويات واللوجوهات</button>
+        </div>
+
+        <!-- Portfolio Cards Grid -->
+        <div class="portfolio-grid" id="portfolioGrid">
+
+          <!-- Real Project 1: KIMO Cap Product Design -->
+          <div class="portfolio-item" data-category="packaging" data-id="p1">
+            <div class="portfolio-card glass-panel">
+              <div class="portfolio-media">
+                <div class="art-preview-badge">PRODUCT DESIGN</div>
+                <img src="images/project-kimo-cap.jpg" alt="تصميم كاب KIMO" class="card-real-img">
+                <div class="portfolio-overlay">
+                  <span class="view-btn"><i class="fa-solid fa-expand"></i> معاينة التفاصيل</span>
+                </div>
+              </div>
+              <div class="portfolio-details">
+                <span class="project-cat">تصميم منتجات وتطريز ثلاثي الأبعاد</span>
+                <h3 class="project-title">مجموعة كاب KIMO Amendment الفاخرة</h3>
+                <p class="project-desc">تصميم كاب حصري مع تطريز نسر بارز 3D، تفاصيل ليزر للتهوية، وحزام إغلاق جلدي معدني أنيق.</p>
+                <div class="project-tags">
+                  <span>3D Embroidery</span>
+                  <span>Product Mockup</span>
+                  <span>Premium</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Real Project 2: Delicious Burger Ad -->
+          <div class="portfolio-item" data-category="social" data-id="p2">
+            <div class="portfolio-card glass-panel">
+              <div class="portfolio-media">
+                <div class="art-preview-badge">SOCIAL ADS</div>
+                <img src="images/project-burger-ad.jpg" alt="إعلان برجر Delicious Burger" class="card-real-img">
+                <div class="portfolio-overlay">
+                  <span class="view-btn"><i class="fa-solid fa-expand"></i> معاينة التفاصيل</span>
+                </div>
+              </div>
+              <div class="portfolio-details">
+                <span class="project-cat">سوشيال ميديا ودمج بصري</span>
+                <h3 class="project-title">بوستر إعلاني لحملة Delicious Burger 40% Off</h3>
+                <p class="project-desc">تصميم إعلاني مبتكر بنظام الشرائح البصرية المتقطعة (Sliced Frame Effect) لجذب الانتباه ومضاعفة المبيعات.</p>
+                <div class="project-tags">
+                  <span>Photoshop</span>
+                  <span>Manipulation</span>
+                  <span>Ad Creative</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Real Project 3: Al Ahly SC 1907 Kit -->
+          <div class="portfolio-item" data-category="apparel" data-id="p3">
+            <div class="portfolio-card glass-panel">
+              <div class="portfolio-media">
+                <div class="art-preview-badge">SPORTS APPAREL</div>
+                <img src="images/project-alahly-kit.jpg" alt="طقم النادي الأهلي 1907" class="card-real-img">
+                <div class="portfolio-overlay">
+                  <span class="view-btn"><i class="fa-solid fa-expand"></i> معاينة التفاصيل</span>
+                </div>
+              </div>
+              <div class="portfolio-details">
+                <span class="project-cat">تصميم أزياء رياضية ومطبوعات</span>
+                <h3 class="project-title">طقم النادي الأهلي التاريخي 1907 (Al Ahly SC)</h3>
+                <p class="project-desc">تصميم تيشيرت رياضي كلاسيكي باللون الأحمر الدخاني مع شعار النسر التاريخي ونمط الفحم الداكن المستوحى من هوية النادي.</p>
+                <div class="project-tags">
+                  <span>Kit Design</span>
+                  <span>Al Ahly</span>
+                  <span>Fabric Pattern</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Real Project 4: ZED FC Jersey -->
+          <div class="portfolio-item" data-category="apparel" data-id="p4">
+            <div class="portfolio-card glass-panel">
+              <div class="portfolio-media">
+                <div class="art-preview-badge">FOOTBALL KIT</div>
+                <img src="images/project-zed-kit.png" alt="طقم نادي ZED FC أديداس" class="card-real-img">
+                <div class="portfolio-overlay">
+                  <span class="view-btn"><i class="fa-solid fa-expand"></i> معاينة التفاصيل</span>
+                </div>
+              </div>
+              <div class="portfolio-details">
+                <span class="project-cat">تصميم أطقم أندية رياضية</span>
+                <h3 class="project-title">طقم نادي ZED FC x Adidas الرسمي</h3>
+                <p class="project-desc">تصميم قميص رياضي فاخر باللون الأسود الملكي مع درجات الأخضر النيون لشعار النادي وشعارات الرعاة العالمية.</p>
+                <div class="project-tags">
+                  <span>Adidas</span>
+                  <span>ZED FC</span>
+                  <span>Jersey Mockup</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Apex Falcon Branding -->
+          <div class="portfolio-item" data-category="branding" data-id="p5">
+            <div class="portfolio-card glass-panel">
+              <div class="portfolio-media" style="background: linear-gradient(135deg, #1e1035, #3c1361);">
+                <div class="art-preview-badge">BRANDING</div>
+                <div class="card-art-illustration">
+                  <svg viewBox="0 0 200 160" width="100%" height="100%">
+                    <circle cx="100" cy="80" r="45" fill="none" stroke="url(#p5_g)" stroke-width="6" stroke-dasharray="8 4"/>
+                    <polygon points="100,45 130,105 70,105" fill="url(#p5_g2)" opacity="0.85"/>
+                    <circle cx="100" cy="85" r="10" fill="#fff"/>
+                    <defs>
+                      <linearGradient id="p5_g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF007F"/><stop offset="1" stop-color="#7928CA"/></linearGradient>
+                      <linearGradient id="p5_g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00f2fe"/><stop offset="1" stop-color="#4facfe"/></linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+                <div class="portfolio-overlay">
+                  <span class="view-btn"><i class="fa-solid fa-expand"></i> معاينة التفاصيل</span>
+                </div>
+              </div>
+              <div class="portfolio-details">
+                <span class="project-cat">هوية بصرية وشعار</span>
+                <h3 class="project-title">هوية شركة Apex Falcon للحلول الرقمية</h3>
+                <p class="project-desc">بناء هوية بصرية كاملة، دليل إرشادات الهوية (Brand Guidelines)، وكروت العمل والأختام.</p>
+                <div class="project-tags">
+                  <span>Illustrator</span>
+                  <span>Brand Guide</span>
+                  <span>Vector</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: Cyberpunk Visual -->
+          <div class="portfolio-item" data-category="branding" data-id="p6">
+            <div class="portfolio-card glass-panel">
+              <div class="portfolio-media" style="background: linear-gradient(135deg, #092c3e, #0369a1);">
+                <div class="art-preview-badge">LOGO & IDENTITY</div>
+                <div class="card-art-illustration">
+                  <svg viewBox="0 0 200 160" width="100%" height="100%">
+                    <path d="M60 110L100 40L140 110L100 90Z" fill="url(#p6_g)" stroke="#38bdf8" stroke-width="3"/>
+                    <circle cx="100" cy="65" r="8" fill="#fff"/>
+                    <defs>
+                      <linearGradient id="p6_g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0284c7"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+                <div class="portfolio-overlay">
+                  <span class="view-btn"><i class="fa-solid fa-expand"></i> معاينة التفاصيل</span>
+                </div>
+              </div>
+              <div class="portfolio-details">
+                <span class="project-cat">هوية وشعارات</span>
+                <h3 class="project-title">شعار وهوية أكاديمية Horizon التعليمية</h3>
+                <p class="project-desc">شعار مينيمالي عصري يرمز للنمو والارتقاء، مع منظومة بصرية متكاملة للمنصات الرقمية.</p>
+                <div class="project-tags">
+                  <span>Illustrator</span>
+                  <span>Minimalist</span>
+                  <span>Modern</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge" data-i18n="services_badge">ماذا أقدم لك؟</span>
+          <h2 class="section-title" data-i18n="services_title">خدمات التصميم <span class="gradient-text">الاحترافية والشاملة</span></h2>
+          <p class="section-subtitle" data-i18n="services_subtitle">حلول بصرية متكاملة مصممة خصيصاً لتناسب أهدافك وتفوق توقعاتك.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon-wrap s1-icon">
+              <i class="fa-solid fa-shirt"></i>
+            </div>
+            <h3 class="service-title" data-i18n="srv_apparel_title">تصميم الأزياء والملابس الرياضية (Apparel)</h3>
+            <p class="service-text" data-i18n="srv_apparel_desc">
+              تصميم أطقم أندية كرة القدم، التيشيرتات الحصرية، الكابات، والملابس الشبابية مع باترونات جاهزة للطباعة وموك اب ثلاثي الأبعاد واقعي.
+            </p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check text-success"></i> تصاميم أطقم رياضية احترافية</li>
+              <li><i class="fa-solid fa-check text-success"></i> تفاصيل تطريز 3D وباترونات أقمشة</li>
+              <li><i class="fa-solid fa-check text-success"></i> ملفات مفصولة الألوان وجاهزة لمصانع الملابس</li>
+            </ul>
+            <a href="https://wa.me/201096580144?text=أرغب%20في%20طلب%20تصميم%20تيشيرت%20أو%20ملابس%20رياضية" target="_blank" class="service-link">
+              <span data-i18n="srv_order_now">اطلب هذه الخدمة</span> <i class="fa-solid fa-arrow-left"></i>
+            </a>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon-wrap s2-icon">
+              <i class="fa-solid fa-photo-film"></i>
+            </div>
+            <h3 class="service-title" data-i18n="srv_social_title">تصاميم السوشيال ميديا والإعلانات</h3>
+            <p class="service-text" data-i18n="srv_social_desc">
+              بوستات إبداعية وكاروسيل وستوريات متناسقة للمطاعم والشركات تجذب المتابعين وترفع معدل المبيعات على انستغرام وفيسبوك وتيك توك.
+            </p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check text-success"></i> دمج بصري ومعالجة أطعمة ومنتجات باحترافية</li>
+              <li><i class="fa-solid fa-check text-success"></i> بانرات إعلانية ذات معدل تحويل ونقر عالٍ</li>
+              <li><i class="fa-solid fa-check text-success"></i> تصاميم مخصصة للهوية والريلز</li>
+            </ul>
+            <a href="https://wa.me/201096580144?text=أرغب%20في%20طلب%20تصاميم%20سوشيال%20ميديا" target="_blank" class="service-link">
+              <span data-i18n="srv_order_now">اطلب هذه الخدمة</span> <i class="fa-solid fa-arrow-left"></i>
+            </a>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon-wrap s3-icon">
+              <i class="fa-solid fa-pen-ruler"></i>
+            </div>
+            <h3 class="service-title" data-i18n="srv_branding_title">تصميم الهويات البصرية والشعارات</h3>
+            <p class="service-text" data-i18n="srv_branding_desc">
+              ابتكار شعارات فريدة لا تُنسى، واختيار ألوان وخطوط تعكس روح علامتك التجارية مع تسليم ملف الدليل الإرشادي (Brand Guideline).
+            </p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check text-success"></i> شعار أساسي وفرعي وأيقونة</li>
+              <li><i class="fa-solid fa-check text-success"></i> ألوان وخطوط مخصصة للعلامة</li>
+              <li><i class="fa-solid fa-check text-success"></i> أوراق ومطبوعات رسمية وبطاقات عمل</li>
+            </ul>
+            <a href="https://wa.me/201096580144?text=أرغب%20في%20طلب%20تصميم%20هوية%20بصرية%20أو%20شعار" target="_blank" class="service-link">
+              <span data-i18n="srv_order_now">اطلب هذه الخدمة</span> <i class="fa-solid fa-arrow-left"></i>
+            </a>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon-wrap s4-icon">
+              <i class="fa-solid fa-box-open"></i>
+            </div>
+            <h3 class="service-title" data-i18n="srv_pack_title">تصميم التغليف والعلب والمنتجات</h3>
+            <p class="service-text" data-i18n="srv_pack_desc">
+              تصاميم جاهزة للمطابع باحترافية، تغليف المنتجات، علب العطور، الأكياس، الملصقات (Stickers)، وموك اب 3D واقعي قبل الطباعة.
+            </p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check text-success"></i> مقاسات داي كت (Dielines) هندسية دقيقة</li>
+              <li><i class="fa-solid fa-check text-success"></i> جودة ألوان طباعية CMYK فائقة الدقة</li>
+              <li><i class="fa-solid fa-check text-success"></i> رندرة 3D واقعية للمنتج النهائي</li>
+            </ul>
+            <a href="https://wa.me/201096580144?text=أرغب%20في%20طلب%20تصميم%20تغليف%20أو%20منتجات" target="_blank" class="service-link">
+              <span data-i18n="srv_order_now">اطلب هذه الخدمة</span> <i class="fa-solid fa-arrow-left"></i>
+            </a>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon-wrap s5-icon">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <h3 class="service-title" data-i18n="srv_uiux_title">تصميم واجهات المواقع والتطبيقات UI/UX</h3>
+            <p class="service-text" data-i18n="srv_uiux_desc">
+              واجهات مستخدم عصرية وسهلة الاستخدام عبر Figma تراعي راحة المستخدم وتزيد التفاعل والتحويل داخل متجرك أو تطبيقك.
+            </p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check text-success"></i> نماذج أولية تفاعلية (Wireframes & Prototypes)</li>
+              <li><i class="fa-solid fa-check text-success"></i> منظومة تصميم كاملة (Design System)</li>
+              <li><i class="fa-solid fa-check text-success"></i> توافق تام مع المطورين والمبرمجين</li>
+            </ul>
+            <a href="https://wa.me/201096580144?text=أرغب%20في%20طلب%20تصميم%20واجهات%20UI/UX" target="_blank" class="service-link">
+              <span data-i18n="srv_order_now">اطلب هذه الخدمة</span> <i class="fa-solid fa-arrow-left"></i>
+            </a>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon-wrap s6-icon">
+              <i class="fa-solid fa-clapperboard"></i>
+            </div>
+            <h3 class="service-title" data-i18n="srv_motion_title">الموشن جرافيك وتحريك الشعارات</h3>
+            <p class="service-text" data-i18n="srv_motion_desc">
+              تحريك احترافي للشعارات وفيديوهات دعائية متحركة تشرح فكرة مشروعك وتجذب الأنظار بأسلوب سينمائي مبتكر.
+            </p>
+            <ul class="service-features">
+              <li><i class="fa-solid fa-check text-success"></i> أنيميشن للشعارات (Logo Intro/Outro)</li>
+              <li><i class="fa-solid fa-check text-success"></i> فيديوهات ترويجية وموشن سوشيال</li>
+              <li><i class="fa-solid fa-check text-success"></i> مؤثرات صوتية وبصرية متناغمة</li>
+            </ul>
+            <a href="https://wa.me/201096580144?text=أرغب%20في%20طلب%20موشن%20جرافيك%20أو%20تحريك%20لوجو" target="_blank" class="service-link">
+              <span data-i18n="srv_order_now">اطلب هذه الخدمة</span> <i class="fa-solid fa-arrow-left"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Price Calculator Section (Replaces fixed packages) -->
+    <section class="section pricing-section" id="calculator">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge" data-i18n="calc_badge">حساب التكلفة الفوري</span>
+          <h2 class="section-title" data-i18n="calc_title">حاسبة تكلفة <span class="gradient-text">التصميم التفاعلية</span></h2>
+          <p class="section-subtitle" data-i18n="calc_subtitle">حدد متطلبات مشروعك بدقة واعرف التكلفة التقديرية فوراً ثم أرسلها مباشرة إلى كريم عبر واتساب!</p>
+        </div>
+
+        <!-- Interactive Custom Cost Calculator Card -->
+        <div class="custom-calculator-card glass-panel">
+          <div class="calc-header">
+            <div class="calc-icon"><i class="fa-solid fa-sliders"></i></div>
+            <div>
+              <h3 data-i18n="calc_header_h3">فصّل طلبك واحصل على تسعير فوري</h3>
+              <p data-i18n="calc_header_p">يمكنك اختيار خدمة واحدة أو عدة خدمات معاً مع تحديد مدة التسليم المناسبة لك.</p>
+            </div>
+          </div>
+
+          <div class="calc-body">
+            <div class="calc-options-grid">
+              <!-- Service Option 1 -->
+              <label class="calc-check-card">
+                <input type="checkbox" name="calc_srv" value="60" data-name="تصميم لوجو احترافي" checked>
+                <div class="check-content">
+                  <div class="check-title">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <span>تصميم شعار (Logo)</span>
+                  </div>
+                  <span class="check-price">+$60</span>
+                </div>
+              </label>
+
+              <!-- Service Option 2 -->
+              <label class="calc-check-card">
+                <input type="checkbox" name="calc_srv" value="80" data-name="تصميم تيشيرت / كاب / زي رياضي (Apparel Design)">
+                <div class="check-content">
+                  <div class="check-title">
+                    <i class="fa-solid fa-shirt"></i>
+                    <span>تصميم ملابس / أطقم رياضية</span>
+                  </div>
+                  <span class="check-price">+$80</span>
+                </div>
+              </label>
+
+              <!-- Service Option 3 -->
+              <label class="calc-check-card">
+                <input type="checkbox" name="calc_srv" value="100" data-name="هوية بصرية كاملة (Brand Identity)">
+                <div class="check-content">
+                  <div class="check-title">
+                    <i class="fa-solid fa-swatchbook"></i>
+                    <span>هوية بصرية متكاملة</span>
+                  </div>
+                  <span class="check-price">+$100</span>
+                </div>
+              </label>
+
+              <!-- Service Option 4 -->
+              <label class="calc-check-card">
+                <input type="checkbox" name="calc_srv" value="70" data-name="تصميم 8 بوستات سوشيال ميديا إعلانية">
+                <div class="check-content">
+                  <div class="check-title">
+                    <i class="fa-solid fa-images"></i>
+                    <span>8 بوستات سوشيال ميديا</span>
+                  </div>
+                  <span class="check-price">+$70</span>
+                </div>
+              </label>
+
+              <!-- Service Option 5 -->
+              <label class="calc-check-card">
+                <input type="checkbox" name="calc_srv" value="80" data-name="تغليف منتج أو علبة + موك اب 3D">
+                <div class="check-content">
+                  <div class="check-title">
+                    <i class="fa-solid fa-box"></i>
+                    <span>تغليف منتجات وموك اب 3D</span>
+                  </div>
+                  <span class="check-price">+$80</span>
+                </div>
+              </label>
+
+              <!-- Service Option 6 -->
+              <label class="calc-check-card">
+                <input type="checkbox" name="calc_srv" value="110" data-name="تصميم واجهة موقع أو تطبيق UI/UX">
+                <div class="check-content">
+                  <div class="check-title">
+                    <i class="fa-solid fa-desktop"></i>
+                    <span>واجهات UI/UX (Figma)</span>
+                  </div>
+                  <span class="check-price">+$110</span>
+                </div>
+              </label>
+            </div>
+
+            <!-- Delivery Speed Add-on -->
+            <div class="calc-speed-row">
+              <label class="speed-label" data-i18n="calc_speed">سرعة التسليم المطلوبة:</label>
+              <div class="speed-radios">
+                <label class="radio-pill">
+                  <input type="radio" name="delivery_speed" value="1" data-speed="عادي (4-7 أيام)" checked>
+                  <span>عادي (4 - 7 أيام)</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="delivery_speed" value="1.25" data-speed="سريع (48-72 ساعة) +25%">
+                  <span>سريع (48 - 72 ساعة) +25%</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="delivery_speed" value="1.5" data-speed="فوري VIP (24 ساعة) +50%">
+                  <span>VIP طارئ (24 ساعة) +50%</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Total Bar -->
+            <div class="calc-total-bar">
+              <div class="total-info">
+                <span class="total-text" data-i18n="calc_total_text">التكلفة التقديرية الإجمالية:</span>
+                <div class="total-price-box">
+                  <span class="currency">$</span>
+                  <span class="total-amount" id="calcTotalAmount">60</span>
+                </div>
+              </div>
+
+              <button id="sendCalcToWhatsapp" class="btn btn-whatsapp btn-large">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span data-i18n="calc_send_btn">إرسال تفاصيل هذا الطلب لكريم عبر واتساب (+20 10 96580144)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Testimonials Section -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge" data-i18n="reviews_badge">ثقة العملاء</span>
+          <h2 class="section-title" data-i18n="reviews_title">ماذا يقول <span class="gradient-text">العملاء والشركاء؟</span></h2>
+          <p class="section-subtitle" data-i18n="reviews_subtitle">أكثر من 150 عميلاً راضياً في السعودية، مصر، الإمارات، والوطن العربي.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Review 1 -->
+          <div class="testimonial-card glass-panel">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "كريم مصمم فنان ومحترف جداً! صمم لنا تيشيرتات وكابات البراند بجودة تطريز ثلاثية الأبعاد خيالية وسهلت على المصنع التنفيذ بدقة متناهية. أنصح بشدة بالتعامل معه."
+            </p>
+            <div class="client-info">
+              <div class="client-avatar" style="background: linear-gradient(135deg, #FF007F, #7928CA);">
+                <span>KM</span>
+              </div>
+              <div>
+                <h4 class="client-name">كريم ممدوح</h4>
+                <p class="client-role">مؤسس براند KIMO للملابس - القاهرة 🇪🇬</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="testimonial-card glass-panel">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "الإعلانات اللي صممها كريم لحملة مطعمنا كانت قمة في الإغراء والإبداع وضاعفت طلبات الدليفري بنسبة كبيرة. تسليم سريع والتزام بالمواعيد واحترافية عالية."
+            </p>
+            <div class="client-info">
+              <div class="client-avatar" style="background: linear-gradient(135deg, #00f2fe, #4facfe);">
+                <span>SA</span>
+              </div>
+              <div>
+                <h4 class="client-name">سعد الدوسري</h4>
+                <p class="client-role">مدير التسويق بسلسلة برجر - الرياض 🇸🇦</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="testimonial-card glass-panel">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "أفكاره في تصميم أطقم الأندية والهويات الرياضية سابقة عصرها. دمج الألوان واختيار الخطوط يعكس فهم عميق لثقافة الجماهير والبراند الرياضي."
+            </p>
+            <div class="client-info">
+              <div class="client-avatar" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+                <span>AH</span>
+              </div>
+              <div>
+                <h4 class="client-name">أحمد حسام</h4>
+                <p class="client-role">رئيس قسم الإعلام الرياضي - دبي 🇦🇪</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge" data-i18n="faq_badge">إجابات استفساراتك</span>
+          <h2 class="section-title" data-i18n="faq_title">الأسئلة <span class="gradient-text">الشائعة</span></h2>
+          <p class="section-subtitle" data-i18n="faq_subtitle">كل ما ترغب في معرفته قبل بدء العمل مع كريم ديزاينر.</p>
+        </div>
+
+        <div class="faq-accordion-wrap">
+          <!-- FAQ 1 -->
+          <div class="faq-item glass-panel">
+            <button class="faq-question">
+              <span data-i18n="faq_q1">كم تستغرق مدة تنفيذ مشروع التصميم؟</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a1">
+                تتراوح مدة تصميم الشعارات والبوستات وتصاميم الملابس بين 2 إلى 4 أيام عمل، بينما تستغرق الهويات البصرية الكاملة من 5 إلى 8 أيام. كما توجد خدمة تسليم سريع وطارئ خلال 24-48 ساعة حسب الطلب.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item glass-panel">
+            <button class="faq-question">
+              <span data-i18n="faq_q2">هل أحصل على الملفات المصدرية والمفتوحة للطباعة؟</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a2">
+                نعم بالتأكيد! يتم تسليمك حزمة ملفات كاملة تشمل الصيغ المفتوحة للبرامج (Adobe Illustrator .AI, Photoshop .PSD, Figma)، بالإضافة إلى صيغ الطباعة عالية الجودة (Vector PDF, EPS) وصيغ الويب الرقمية (PNG بخلفية شفافة، JPG، WebP).
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item glass-panel">
+            <button class="faq-question">
+              <span data-i18n="faq_q3">ماذا عن التعديلات إذا أردت تغيير شيء في التصميم؟</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a3">
+                رضاك التام هو أولويتي! نوفر جولات تعديل مجانية لضمان وصول التصميم إلى الصورة الدقيقة التي تتطلع إليها قبل التسليم النهائي.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item glass-panel">
+            <button class="faq-question">
+              <span data-i18n="faq_q4">ما هي طرق الدفع المتاحة؟</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a4">
+                ندعم مختلف وسائل الدفع المريحة داخل وخارج الوطن العربي: فودافون كاش و InstaPay والتحويل البنكي (داخل مصر)، STC Pay والراجحي (داخل السعودية)، PayPal، وبطاقات فيزا وماستركارد والعملات الرقمية USDT.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Direct Order Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge" data-i18n="contact_badge">جاهز للتميز؟</span>
+          <h2 class="section-title" data-i18n="contact_title">تواصل واطلب <span class="gradient-text">تصميمك الآن</span></h2>
+          <p class="section-subtitle" data-i18n="contact_subtitle">أرسل رسالتك وسأرد عليك خلال دقائق لبدء تحويل رؤيتك إلى واقع مبهر.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Direct Info Card -->
+          <div class="contact-info-card glass-panel">
+            <h3 data-i18n="contact_info_title">معلومات التواصل المباشر</h3>
+            <p data-i18n="contact_info_desc">تستطيع التواصل معي مباشرة عبر واتساب على الرقم التالي أو إرسال تفاصيل مشروعك عبر النموذج:</p>
+
+            <div class="contact-channels">
+              <a href="https://wa.me/201096580144?text=مرحباً%20كريم،%20أود%20بدء%20مشروع%20تصميم" target="_blank" rel="noopener" class="contact-channel-item whatsapp-channel">
+                <div class="channel-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <span class="channel-label">واتساب المباشر (WhatsApp)</span>
+                  <span class="channel-val">+20 10 96580144</span>
+                </div>
+              </a>
+
+              <a href="tel:+201096580144" class="contact-channel-item phone-channel">
+                <div class="channel-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <span class="channel-label">اتصال هاتفي مباشر</span>
+                  <span class="channel-val">+20 10 96580144</span>
+                </div>
+              </a>
+
+              <a href="mailto:kaream.designer@gmail.com" class="contact-channel-item email-channel">
+                <div class="channel-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="channel-label">البريد الإلكتروني الرسمي</span>
+                  <span class="channel-val">kaream.designer@gmail.com</span>
+                </div>
+              </a>
+
+              <div class="contact-channel-item location-channel">
+                <div class="channel-icon"><i class="fa-solid fa-globe"></i></div>
+                <div>
+                  <span class="channel-label">نطاق العمل والخدمة</span>
+                  <span class="channel-val">مصر / متاح لخدمة العملاء حول العالم (عن بُعد)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links Grid -->
+            <div class="social-links-block">
+              <h4 data-i18n="contact_social_title">تابع حساباتي ومعارضي الرسمية:</h4>
+              <div class="social-badges">
+                <a href="https://behance.net" target="_blank" rel="noopener" class="social-badge behance" title="Behance Portfolio"><i class="fa-brands fa-behance"></i> Behance</a>
+                <a href="https://dribbble.com" target="_blank" rel="noopener" class="social-badge dribbble" title="Dribbble"><i class="fa-brands fa-dribbble"></i> Dribbble</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="social-badge instagram" title="Instagram"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-badge linkedin" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                <a href="https://t.me" target="_blank" rel="noopener" class="social-badge telegram" title="Telegram"><i class="fa-brands fa-telegram"></i> Telegram</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-card glass-panel">
+            <form id="projectContactForm" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="clientName" data-i18n="form_name">الاسم الكريم *</label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-user input-icon"></i>
+                    <input type="text" id="clientName" name="name" placeholder="مثال: أحمد محمد" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="clientPhone" data-i18n="form_phone">رقم الهاتف / واتساب *</label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-phone input-icon"></i>
+                    <input type="tel" id="clientPhone" name="phone" placeholder="+20 10 96580144" required>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="serviceType" data-i18n="form_service">نوع التصميم المطلوب *</label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-shapes input-icon"></i>
+                    <select id="serviceType" name="service" required>
+                      <option value="تصميم أزياء وملابس رياضية وكابات (Apparel)">تصميم أزياء وملابس رياضية وكابات (Apparel)</option>
+                      <option value="تصاميم سوشيال ميديا وإعلانات مطاعم وشركات">تصاميم سوشيال ميديا وإعلانات مطاعم وشركات</option>
+                      <option value="هوية بصرية وشعار (Logo & Branding)">هوية بصرية وشعار (Logo & Branding)</option>
+                      <option value="تصميم تغليف علب ومنتجات وموك اب 3D">تصميم تغليف علب ومنتجات وموك اب 3D</option>
+                      <option value="تصميم واجهات مواقع وتطبيقات UI/UX">تصميم واجهات مواقع وتطبيقات UI/UX</option>
+                      <option value="فيديو موشن جرافيك وتحريك شعار">فيديو موشن جرافيك وتحريك شعار</option>
+                      <option value="تصميم مخصص">تصميم مخصص</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="budgetRange" data-i18n="form_budget">الميزانية التقريبية</label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-dollar-sign input-icon"></i>
+                    <select id="budgetRange" name="budget">
+                      <option value="100$ - 250$">100$ - 250$ (مشاريع صغيرة)</option>
+                      <option value="250$ - 500$" selected>250$ - 500$ (مشاريع متوسطة)</option>
+                      <option value="500$ - 1000$">500$ - 1000$ (مشاريع متكاملة)</option>
+                      <option value="أكثر من 1000$">+1000$ (شركات وبراندات)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="projectDetails" data-i18n="form_details">تفاصيل وفكرة المشروع *</label>
+                <div class="input-wrap">
+                  <textarea id="projectDetails" name="details" rows="4" placeholder="اكتب نبذة عن نشاطك التجاري، المتطلبات الخاصة، أو أي نماذج تفضلها..." required></textarea>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-glow btn-large">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span data-i18n="form_submit_btn">إرسال الطلب والمتابعة عبر واتساب</span>
+                </button>
+              </div>
+
+              <div id="formStatusMessage" class="form-status-msg" style="display: none;"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Interactive Modal Dialog -->
+  <dialog id="projectModal" class="project-modal glass-panel" closedby="any">
+    <div class="modal-content-inner">
+      <button id="closeModalBtn" class="modal-close-btn" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+
+      <div class="modal-grid">
+        <div class="modal-preview-box" id="modalPreviewBox">
+          <!-- Dynamic Real Image or Art inserted via JS -->
+        </div>
+
+        <div class="modal-info-box">
+          <span class="modal-tag" id="modalCategory">تصميم هوية وشعار</span>
+          <h2 class="modal-title" id="modalTitle">عنوان المشروع</h2>
+          <p class="modal-desc" id="modalDescription">تفاصيل المشروع وشرح فكرته الإبداعية ومخرجات العمل...</p>
+
+          <div class="modal-meta-section">
+            <div class="meta-row">
+              <span class="meta-label"><i class="fa-solid fa-user-tie"></i> العميل:</span>
+              <span class="meta-val" id="modalClient">براند KIMO للملابس</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label"><i class="fa-solid fa-clock"></i> مدة التنفيذ:</span>
+              <span class="meta-val" id="modalDuration">3 أيام عمل</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label"><i class="fa-solid fa-layer-group"></i> البرامج المستخدمة:</span>
+              <span class="meta-val" id="modalTools">Photoshop, Illustrator</span>
+            </div>
+          </div>
+
+          <!-- Color Palette Showcase -->
+          <div class="modal-palette-box">
+            <h4>باليت الألوان المعتمدة:</h4>
+            <div class="palette-swatches" id="modalPalette">
+              <span class="swatch" style="background:#FF007F;" title="#FF007F"></span>
+              <span class="swatch" style="background:#7928CA;" title="#7928CA"></span>
+              <span class="swatch" style="background:#00f2fe;" title="#00f2fe"></span>
+              <span class="swatch" style="background:#111827;" title="#111827"></span>
+            </div>
+          </div>
+
+          <div class="modal-cta-row">
+            <a href="#" id="modalOrderSimilarBtn" class="btn btn-whatsapp btn-full" target="_blank">
+              <i class="fa-brands fa-whatsapp"></i> اطلب تصميماً مشابهاً عبر واتساب (+20 10 96580144)
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Mobile Floating WhatsApp Button -->
+  <a href="https://wa.me/201096580144?text=مرحباً%20كريم%20ديزاينر،%20أرغب%20في%20طلب%20تصميم%20جديد" target="_blank" rel="noopener" class="floating-whatsapp" aria-label="محادثة واتساب">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="floating-tooltip">تحدث مع كريم على واتساب (+20 10 96580144) ✦</span>
+  </a>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="الرجوع للأعلى">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-symbol">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <path d="M8 8L20 20L8 32V8Z" fill="#FF007F"/>
+                <path d="M32 8L20 20L32 32V8Z" fill="#00f2fe"/>
+                <circle cx="20" cy="20" r="4" fill="#fff"/>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="brand-name">KAREAM</span>
+              <span class="brand-sub">DESIGNER</span>
+            </div>
+          </div>
+          <p class="footer-tagline" data-i18n="footer_tagline">
+            ابتكار بصري لا حدود له. تصاميم جرافيك وأزياء وهوية بصرية ترتقي بعلامتك التجارية إلى القمة.
+          </p>
+          <div class="footer-phone-badge">
+            <i class="fa-brands fa-whatsapp text-success"></i> <strong>+20 10 96580144</strong>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 data-i18n="footer_quick_links">روابط سريعة</h4>
+          <ul>
+            <li><a href="#hero" data-i18n="nav_home">الرئيسية</a></li>
+            <li><a href="#about" data-i18n="nav_about">عن كريم</a></li>
+            <li><a href="#portfolio" data-i18n="nav_portfolio">معرض الأعمال</a></li>
+            <li><a href="#services" data-i18n="nav_services">الخدمات</a></li>
+            <li><a href="#calculator" data-i18n="nav_calc">حاسبة التكلفة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 data-i18n="footer_services">خدمات التصميم</h4>
+          <ul>
+            <li><a href="#services">تصميم الأزياء والملابس الرياضية</a></li>
+            <li><a href="#services">تصاميم السوشيال ميديا والإعلانات</a></li>
+            <li><a href="#services">تصميم الهويات والشعارات</a></li>
+            <li><a href="#services">تغليف المنتجات وموك اب 3D</a></li>
+            <li><a href="#services">تصميم واجهات UI/UX</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4 data-i18n="footer_connect">تواصل مباشر</h4>
+          <p>مستعد لتنفيذ تصاميمك الإبداعية على مدار الساعة.</p>
+          <div class="footer-contact-badge">
+            <i class="fa-solid fa-bolt text-cyan"></i> متاح للعمل الحر والتعاقد
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> <strong class="text-glow">Kaream Designer</strong> (+20 10 96580144). جميع الحقوق محفوظة | صُنع بإبداع وشغف.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
